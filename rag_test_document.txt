@@ -1,0 +1,14 @@
+﻿VERISCAN RAG TEST DOCUMENT
+
+Document Title: Basic Facts About France
+
+1. The capital city of France is Paris.
+2. France is located in Western Europe.
+3. The official language of France is French.
+4. The currency used in France is the Euro.
+5. The Eiffel Tower is located in Paris.
+6. France is a member of the European Union.
+
+This document is created specifically to test document ingestion,
+text chunking, embedding generation, vector storage, retrieval,
+and evidence-based claim verification.

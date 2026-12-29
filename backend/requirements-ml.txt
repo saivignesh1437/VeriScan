@@ -1,0 +1,4 @@
+# Optional CPU-only neural embeddings (install only if desired; ~250MB disk, ~400MB RAM when loaded)
+# VeriScan automatically falls back to lightweight local deterministic vector embeddings if not installed.
+sentence-transformers>=3.0.0,<4.0.0
+torch>=2.2.0,<3.0.0
